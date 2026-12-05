@@ -4,3 +4,4 @@
 ## Лекции и материалы (слайды, домашние задания, код с занятий)
 01. [Attention. Transformer](lesson-01)
 02. [Large Language Models](lesson-02)
+03. [Retrieval-Augmented Generation](lesson-03)
